@@ -1,0 +1,138 @@
+
+Map of Debug\timer.sm8 from link file Debug\timer.lkf - Sun Jul  5 22:16:13 2026
+
+
+                               --------
+                               Segments
+                               --------
+
+start 00008080 end 00008080 length     0 segment .const
+start 000080be end 000081a4 length   230 segment .text
+start 00004000 end 00004000 length     0 segment .eeprom
+start 00000000 end 00000036 length    54 segment .bsct, initialized
+start 00008088 end 000080be length    54 segment .bsct, from
+start 00000036 end 0000003c length     6 segment .ubsct
+start 0000003c end 0000003c length     0 segment .bit
+start 0000003c end 0000003c length     0 segment .share
+start 00000100 end 00000100 length     0 segment .data
+start 00000100 end 00000100 length     0 segment .bss
+start 00000000 end 000001a5 length   421 segment .info.
+start 00000000 end 000005d2 length  1490 segment .debug
+start 00008000 end 00008080 length   128 segment .const
+start 00008080 end 00008088 length     8 segment .init
+
+
+                               -------
+                               Modules
+                               -------
+
+C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8:
+start 000080be end 0000810e length    80 section .text
+start 00000100 end 00000100 length     0 section .bss
+start 00000036 end 00000036 length     0 section .ubsct
+start 00000000 end 00000033 length    51 section .info.
+
+Debug\main.o:
+start 0000810e end 000081a3 length   149 section .text
+start 00000000 end 00000036 length    54 section .bsct
+start 00000000 end 00000467 length  1127 section .debug
+start 00000033 end 0000009c length   105 section .info.
+
+(C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\libm0.sm8)xreg.o:
+start 00000036 end 00000039 length     3 section .ubsct
+start 0000009c end 000000ca length    46 section .info.
+
+(C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\libm0.sm8)yreg.o:
+start 00000039 end 0000003c length     3 section .ubsct
+start 000000ca end 000000f8 length    46 section .info.
+
+Debug\stm8_interrupt_vector.o:
+start 000081a3 end 000081a4 length     1 section .text
+start 00000467 end 000005d2 length   363 section .debug
+start 000000f8 end 00000172 length   122 section .info.
+start 00008000 end 00008080 length   128 section .const
+
+
+                             -----------
+                             Stack usage
+                             -----------
+
+Debug\main.o:
+_main                  >    2   (2)
+f_TIM4_Update_ISR      >    6   (6)
+
+Debug\stm8_interrupt_vector.o:
+f_NonHandledInterrupt  >    6   (6)
+
+Stack size: 8
+
+
+                              ---------
+                              Call tree
+                              ---------
+   1 > __stext: (0)
+
+   2 > _main: (2)
+
+   3 > f_NonHandledInterrupt: (6)
+
+   4 > f_TIM4_Update_ISR: (6)
+
+
+
+                               -------
+                               Symbols
+                               -------
+
+_CLK_CKDIVR             00000034   defined in Debug\main.o section .bsct, initialized
+_EXTI_CR1               00000024   defined in Debug\main.o section .bsct, initialized
+_PA_CR1                 00000012   defined in Debug\main.o section .bsct, initialized
+_PA_CR2                 0000001a   defined in Debug\main.o section .bsct, initialized
+_PA_DDR                 0000000a   defined in Debug\main.o section .bsct, initialized
+_PA_IDR                 00000022   defined in Debug\main.o section .bsct, initialized
+_PA_ODR                 00000002   defined in Debug\main.o section .bsct, initialized
+_PB_CR1                 00000014   defined in Debug\main.o section .bsct, initialized
+_PB_CR2                 0000001c   defined in Debug\main.o section .bsct, initialized
+_PB_DDR                 0000000c   defined in Debug\main.o section .bsct, initialized
+_PB_ODR                 00000004   defined in Debug\main.o section .bsct, initialized
+_PC_CR1                 00000016   defined in Debug\main.o section .bsct, initialized
+_PC_CR2                 0000001e   defined in Debug\main.o section .bsct, initialized
+_PC_DDR                 0000000e   defined in Debug\main.o section .bsct, initialized
+_PC_ODR                 00000006   defined in Debug\main.o section .bsct, initialized
+_PD_CR1                 00000018   defined in Debug\main.o section .bsct, initialized
+_PD_CR2                 00000020   defined in Debug\main.o section .bsct, initialized
+_PD_DDR                 00000010   defined in Debug\main.o section .bsct, initialized
+_PD_ODR                 00000008   defined in Debug\main.o section .bsct, initialized
+_TIM4_ARR               00000032   defined in Debug\main.o section .bsct, initialized
+_TIM4_CNTR              0000002e   defined in Debug\main.o section .bsct, initialized
+_TIM4_CR1               00000026   defined in Debug\main.o section .bsct, initialized
+_TIM4_EGR               0000002c   defined in Debug\main.o section .bsct, initialized
+_TIM4_IER               00000028   defined in Debug\main.o section .bsct, initialized
+_TIM4_PSCR              00000030   defined in Debug\main.o section .bsct, initialized
+_TIM4_SR                0000002a   defined in Debug\main.o section .bsct, initialized
+__endmem                000001ff   defined in command file
+                                   *** not used ***
+__endzp                 0000003c   defined in command file section .ubsct
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+__idesc__               00008080   defined in linker section .init
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+__memory                00000100   defined in command file section .bss
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+__stack                 000003ff   defined in command file
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+__startmem              00000100   defined in command file section .bss
+                                   *** not used ***
+__stext                 000080be   defined in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8 section .text
+                                   used in Debug\stm8_interrupt_vector.o
+__vectab                00008000   defined in Debug\stm8_interrupt_vector.o section .const
+_exit                   0000810c   defined in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8 section .text
+_main                   0000810e   defined in Debug\main.o section .text
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+_milli_sec              00000000   defined in Debug\main.o section .bsct, initialized
+c_x                     00000036   defined in (C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\libm0.sm8)xreg.o section .ubsct
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+c_y                     00000039   defined in (C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\libm0.sm8)yreg.o section .ubsct
+                                   used in C:\Program Files (x86)\COSMIC\FSE_Compilers\CXSTM8\Lib\crtsi0.sm8
+f_NonHandledInterrupt   000081a3   defined in Debug\stm8_interrupt_vector.o section .text
+f_TIM4_Update_ISR       00008180   defined in Debug\main.o section .text
+                                   used in Debug\stm8_interrupt_vector.o
